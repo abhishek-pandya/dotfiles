@@ -8,7 +8,7 @@ and Codex:
 
 Pstack is fetched directly from your fork, using the same
 `harness/pstack/claude-code` package as upstream's marketplace. It is pinned to
-commit `491cb70cbb05f3e9ad3062b94dc93bc8db06ffd1` (plugin version `0.15.36-abhi.7`).
+commit `d7c7a16b1d47f44cf77f24e452209db61c218781` (plugin version `0.15.36-abhi.8`).
 The pin keeps installations consistent across environments. No upstream skill
 files are copied into this repository. The package includes `abhi-mode`, and
 `poteto-mode` reads it for personal coding and planning guidance before choosing
