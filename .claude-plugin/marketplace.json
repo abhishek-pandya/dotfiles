@@ -16,7 +16,7 @@
         "source": "git-subdir",
         "url": "https://github.com/abhishek-pandya/plugins.git",
         "path": "./harness/pstack/claude-code",
-        "sha": "e3208362b13c8eae0acf5fca3847d872691b7577"
+        "sha": "491cb70cbb05f3e9ad3062b94dc93bc8db06ffd1"
       },
       "category": "Productivity",
       "policy": {
